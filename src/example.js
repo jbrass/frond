@@ -1,4 +1,4 @@
-export default `
+const example = `
 C4Context
 title System Context diagram for Internet Banking System
 Enterprise_Boundary(b0, "BankBoundary0") {
@@ -45,3 +45,5 @@ UpdateLayoutConfig($c4ShapeInRow="3", $c4BoundaryInRow="1")
 
 
 `;
+
+export default example;
